@@ -61,7 +61,7 @@ Worker ──► Pehchaan ──► Parakh ──► Talaash ──► Niyokta �
 
 ```bash
 npm install
-npm test          # 21 tests, all green
+npm test
 npm run demo:cli  # the full loop in your terminal
 npm run build && npm start  # web app on :8080  (/demo, /mesh, /worker/:id)
 ```
