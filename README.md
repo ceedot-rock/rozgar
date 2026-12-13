@@ -92,7 +92,7 @@ No API keys. No accounts. No network calls. The mesh issues its own ES256-signed
 ┌──────────────────────────────▼────────────────────────────────────────────────────────┐
 │  EXISTING LAB STACK (called, not rebuilt)                                             │
 │  Agent Rider — agentrider.fly.dev (identity, verify, DMs, toll gates G1–G7) [LIVE]     │
-│  CuNi verifier — G5 exactness gate [LIVE] · AwLPay multi-rail [LIVE] · Warrant/G4 [LIVE]│
+│  CuNi verifier — G5 exactness gate [LIVE] · AwLPay/Warrant: tested, not live          │
 └───────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
